@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bolly — Knock Out Flakes | Premium Anti-Dandruff Shampoo</title>
+  <meta name="description" content="Bolly Clarify Shampoo — clinically proven to knock out flakes from root to shine." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========= NAVBAR ========= -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">bolly</a>
+
+    <div class="nav-links">
+      <a href="#home"     class="nav-link active">Shop</a>
+      <a href="#about"    class="nav-link">About</a>
+      <a href="#features" class="nav-link">Blog</a>
+      <a href="#features" class="nav-link">Contact</a>
+    </div>
+
+    <button class="cart-btn" id="cart-btn">
+      Cart
+      <span class="cart-plus">+</span>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </nav>
+
+  <!-- ========= HERO ========= -->
+  <section class="hero" id="hero">
+
+    <!-- Left: headline -->
+    <div class="hero-left">
+      <span class="badge" id="hero-badge">
+        FROM ROOT <span class="badge-pill">TO SHINE</span>
+      </span>
+      <h1 class="headline" id="headline">
+        <span>KNOCK</span>
+        <span>OUT</span>
+        <span>FLAKES</span>
+      </h1>
+    </div>
+
+    <!-- Center: 3D bottle canvas -->
+    <div class="hero-center">
+      <canvas id="bottle-canvas"></canvas>
+    </div>
+
+    <!-- Right: copy + CTA -->
+    <div class="hero-right" id="hero-right">
+      <p class="hero-copy">Journey in to the<br>wonderful world<br>of shampoo</p>
+      <button class="cta-btn" id="explore-btn">
+        EXPLORE MORE
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="19" x2="19" y2="5"/>
+          <polyline points="9 5 19 5 19 15"/>
+        </svg>
+      </button>
+    </div>
+
+  </section>
+
+  <!-- ========= FEATURES ========= -->
+  <section class="features" id="features">
+    <h2 class="features-title">Why Choose <span>Bolly</span>?</h2>
+    <div class="features-grid">
+      <div class="feat-card">
+        <h3>Clinically Proven</h3>
+        <p>Tested and verified by leading dermatologists for maximum efficacy against dandruff.</p>
+      </div>
+      <div class="feat-card">
+        <h3>Gentle Formula</h3>
+        <p>pH-balanced and free from harsh chemicals. Safe for daily use on all hair types.</p>
+      </div>
+      <div class="feat-card">
+        <h3>Fast Results</h3>
+        <p>Visible reduction of flakes from the very first wash. Long-lasting protection guaranteed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CART MODAL ========= -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Your Cart</h3>
+        <button class="modal-close" id="modal-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="cart-empty" class="cart-empty">Your cart is empty.</div>
+        <div id="cart-item-row" style="display:none">
+          <div class="cart-item">
+            <div>
+              <strong>Bolly Clarify Shampoo</strong>
+              <p style="color:#6b7280;font-size:.85rem;margin-top:2px">$24.99 each</p>
+            </div>
+            <div class="qty-row">
+              <button id="qty-minus">−</button>
+              <span id="qty-val">1</span>
+              <button id="qty-plus">+</button>
+              <button id="remove-item" style="margin-left:12px;color:#ef4444;font-size:.8rem">Remove</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer" id="modal-footer" style="display:none">
+        <span>Total: <strong id="cart-total">$24.99</strong></span>
+        <button class="cta-btn" id="checkout-btn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"><span id="toast-msg"></span></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
